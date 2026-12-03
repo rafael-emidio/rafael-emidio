@@ -28,6 +28,5 @@ Currently, I work on the development and maintenance of **Claro's national onlin
 
 ### 📫 Connect with Me
 
-- 🌐 **Portfolio:** [rafaelemidio.dev](https://www.rafaelemidio.dev/)
 - 💼 **LinkedIn:** [linkedin.com/in/rafael-emidio-siqueira](https://www.linkedin.com/in/rafael-emidio-siqueira)
 - 📧 **Email:** [rafaelemiidio@gmail.com](mailto:rafaelemiidio@gmail.com)
